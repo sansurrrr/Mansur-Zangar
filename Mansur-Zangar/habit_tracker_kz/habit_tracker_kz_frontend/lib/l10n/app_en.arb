@@ -1,0 +1,54 @@
+{
+  "appTitle": "Habit Tracker",
+  "habits": "Habits",
+  "add": "Add",
+  "series": "Streak: {count}",
+  "@series": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "navHome": "Home",
+  "navStats": "Stats",
+  "navSettings": "Settings",
+  "navAdd": "Add",
+  "settingsTitle": "Settings",
+  "appearance": "Appearance",
+  "theme": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "language": "Language",
+  "habitsSection": "Habits",
+  "editHabits": "Edit Habits",
+  "editHabitsSubtitle": "Add, edit or delete habits",
+  "notifications": "Notifications",
+  "timeOfDay": "Time of Day",
+  "smartAlerts": "Smart Alerts",
+  "manageHabitsTitle": "Manage Habits",
+  "addHobbyTitle": "Add Habit",
+  "sectionHobbies": "Hobbies",
+  "sectionGrateful": "Grateful",
+  "sectionHealthfulness": "Healthfulness",
+  "sectionMindfulness": "Mindfulness",
+  "sectionFitness": "Fitness",
+  "search": "Search",
+  "all": "All",
+  "addedItem": "\"{title}\" added",
+  "@addedItem": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "edit": "Edit",
+  "delete": "Delete",
+  "title": "Title",
+  "streak": "Streak",
+  "progress": "Progress",
+  "cancel": "Cancel",
+  "save": "Save"
+}

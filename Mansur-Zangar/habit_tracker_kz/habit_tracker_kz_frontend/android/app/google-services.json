@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "804511139867",
+    "project_id": "habittrackerkz-d0477",
+    "storage_bucket": "habittrackerkz-d0477.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:804511139867:android:33ab5d24b157cc859910be",
+        "android_client_info": {
+          "package_name": "kz.adet.habit_tracker_kz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgj5nbjBlHqacH1fGVdBAFh9FcJLqG58o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

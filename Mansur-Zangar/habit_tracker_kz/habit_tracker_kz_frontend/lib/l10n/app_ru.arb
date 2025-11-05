@@ -1,0 +1,54 @@
+{
+  "appTitle": "Трекер привычек",
+  "habits": "Привычки",
+  "add": "Добавить",
+  "series": "Серия: {count}",
+  "@series": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "navHome": "Главная",
+  "navStats": "Статистика",
+  "navSettings": "Настройки",
+  "navAdd": "Добавить",
+  "settingsTitle": "Настройки",
+  "appearance": "Внешний вид",
+  "theme": "Тема",
+  "themeSystem": "Системная",
+  "themeLight": "Светлая",
+  "themeDark": "Тёмная",
+  "language": "Язык",
+  "habitsSection": "Привычки",
+  "editHabits": "Редактировать привычки",
+  "editHabitsSubtitle": "Добавлять, изменять и удалять привычки",
+  "notifications": "Уведомления",
+  "timeOfDay": "Время дня",
+  "smartAlerts": "Умные напоминания",
+  "manageHabitsTitle": "Управление привычками",
+  "addHobbyTitle": "Добавить привычку",
+  "sectionHobbies": "Хобби",
+  "sectionGrateful": "Благодарность",
+  "sectionHealthfulness": "Здоровье",
+  "sectionMindfulness": "Осознанность",
+  "sectionFitness": "Фитнес",
+  "search": "Поиск",
+  "all": "Все",
+  "addedItem": "\"{title}\" добавлено",
+  "@addedItem": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "edit": "Изменить",
+  "delete": "Удалить",
+  "title": "Название",
+  "streak": "Серия",
+  "progress": "Прогресс",
+  "cancel": "Отмена",
+  "save": "Сохранить"
+}

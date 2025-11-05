@@ -1,0 +1,54 @@
+{
+  "appTitle": "Әдет күнделігі",
+  "habits": "Әдеттер",
+  "add": "Қосу",
+  "series": "Серия: {count}",
+  "@series": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "navHome": "Басты",
+  "navStats": "Статистика",
+  "navSettings": "Баптаулар",
+  "navAdd": "Қосу",
+  "settingsTitle": "Баптаулар",
+  "appearance": "Сыртқы түр",
+  "theme": "Тақырып",
+  "themeSystem": "Жүйелік",
+  "themeLight": "Жарық",
+  "themeDark": "Қараңғы",
+  "language": "Тіл",
+  "habitsSection": "Әдеттер",
+  "editHabits": "Әдеттерді өзгерту",
+  "editHabitsSubtitle": "Әдеттерді қосу, өзгерту және жою",
+  "notifications": "Хабарламалар",
+  "timeOfDay": "Күн уақыты",
+  "smartAlerts": "Ақылды ескертулер",
+  "manageHabitsTitle": "Әдеттерді басқару",
+  "addHobbyTitle": "Әдет қосу",
+  "sectionHobbies": "Хоббилер",
+  "sectionGrateful": "Алғыс",
+  "sectionHealthfulness": "Денсаулық",
+  "sectionMindfulness": "Зейін",
+  "sectionFitness": "Фитнес",
+  "search": "Іздеу",
+  "all": "Барлығы",
+  "addedItem": "\"{title}\" қосылды",
+  "@addedItem": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "edit": "Өзгерту",
+  "delete": "Жою",
+  "title": "Атауы",
+  "streak": "Серия",
+  "progress": "Прогресс",
+  "cancel": "Бас тарту",
+  "save": "Сақтау"
+}
